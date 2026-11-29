@@ -1,0 +1,13 @@
+'''
+Given an array arr[], find the elements whose value is equal to the position where they appear.
+
+Note: There can be more than one element in the array which have the same value as its position. You need to include the position of every such element.
+'''
+class Solution:
+    def valEqualToPos(self, arr):
+        # code here
+        list1=[]
+        for i in range (len(arr)):
+            if(i+1 == arr[i]):
+                list1.append(arr[i])
+        return list1
