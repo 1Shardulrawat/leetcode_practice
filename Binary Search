@@ -1,0 +1,10 @@
+'''
+Given a sorted array arr[] of distinct integers and an integer k, return the 0-based index of k if it is present in the array. Otherwise, return -1.
+'''
+class Solution:
+    def binarySearch(self, arr: list[int], k: int) -> int:
+        for i in range (len(arr)):
+            if(arr[i]==k):
+                return i
+        else:
+            return -1
